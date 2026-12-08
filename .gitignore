@@ -4,4 +4,5 @@
 # include-on-every-level
 !.gitignore
 !.editorconfig
+!readme.md
 
