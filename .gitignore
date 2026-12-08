@@ -2,7 +2,7 @@
 *
 
 # include-on-every-level
-!.gitignore
 !.editorconfig
+!.gitignore
 !readme.md
 
